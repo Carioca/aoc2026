@@ -10,3 +10,9 @@ program = open('input.txt', 'r').readline()[:-1]
 print(sum(
         (distance[pair] for pair in pairwise(f'r{program}'))
     ))
+
+new_program = ''.join(sorted(list(program), key=lambda x: 'rvbgyo'.find(x)))
+
+print(sum(
+        (distance[pair] for pair in pairwise(f'r{new_program}'))
+    ))
